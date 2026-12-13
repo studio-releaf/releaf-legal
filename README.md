@@ -36,7 +36,7 @@ Kullanım Şartları (Türkçe)
 
 
 Operator / Data Controller: Göker Atasever ("Atasever Software")
-Email: ataseversoftware@gmail.com
+Email: info@ataseversoftware.com
 Jurisdiction: Eskişehir, Türkiye
 
 
